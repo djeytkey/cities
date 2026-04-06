@@ -22,7 +22,7 @@ class SyncOzoneCities extends Command
      *
      * @var string
      */
-    protected $description = 'Sync cities from Ozone API using exact uppercase name matching';
+    protected $description = 'Build API vs cities diff into api_ecarts without changing cities/sales';
 
     /**
      * Execute the console command.
@@ -48,87 +48,13 @@ class SyncOzoneCities extends Command
             return 1;
         }
 
-        $existingCities = City::all();
-        $existingByName = [];
+        $rowsCount = $this->syncApiEcarts($apiCities, $dryRun);
 
-        foreach ($existingCities as $city) {
-            $existingByName[$this->normalizeName($city->name)] = $city;
-        }
-
-        $apiNames = [];
-        $created = 0;
-        $updated = 0;
-        $unchanged = 0;
-
-        $syncClosure = function () use (
-            $apiCities,
-            $dryRun,
-            &$existingByName,
-            &$apiNames,
-            &$created,
-            &$updated,
-            &$unchanged
-        ) {
-            foreach ($apiCities as $apiCity) {
-                $name = $this->normalizeName((string) data_get($apiCity, 'NAME', ''));
-                $livraison = (string) data_get($apiCity, 'DELIVERED-PRICE', '');
-
-                if ($name === '') {
-                    continue;
-                }
-
-                $apiNames[] = $name;
-                $localCity = $existingByName[$name] ?? null;
-
-                if (!$localCity) {
-                    $localCity = new City();
-                    $localCity->name = $name;
-                    $localCity->livraison = $livraison;
-                    $created++;
-
-                    if (!$dryRun) {
-                        $localCity->save();
-                        $existingByName[$name] = $localCity;
-                    }
-                    continue;
-                }
-
-                $hasChanged = ((string) $localCity->name !== $name)
-                    || ((string) $localCity->livraison !== $livraison);
-
-                if ($hasChanged) {
-                    $updated++;
-                    if (!$dryRun) {
-                        $localCity->name = $name;
-                        $localCity->livraison = $livraison;
-                        $localCity->save();
-                    }
-                } else {
-                    $unchanged++;
-                }
-            }
-        };
-
-        if ($dryRun) {
-            $syncClosure();
-        } else {
-            DB::transaction($syncClosure);
-        }
-
-        $this->syncApiEcarts($apiCities, $dryRun);
-
-        $apiNames = array_unique($apiNames);
-        $localNormalizedNames = $existingCities->map(function ($city) {
-            return $this->normalizeName($city->name);
-        })->all();
-        $notFoundInApi = array_values(array_diff($localNormalizedNames, $apiNames));
-
-        $this->info($dryRun ? 'Ozone cities dry-run completed (no DB writes).' : 'Ozone cities sync completed.');
+        $this->info($dryRun ? 'Dry-run completed (no DB writes).' : 'Sync completed.');
         $this->line('API cities: ' . count($apiCities));
-        $this->line(($dryRun ? 'Would create: ' : 'Created: ') . $created);
-        $this->line(($dryRun ? 'Would update: ' : 'Updated: ') . $updated);
-        $this->line('Unchanged: ' . $unchanged);
-        $this->line('Local cities not found in API (kept as-is): ' . count($notFoundInApi));
+        $this->line(($dryRun ? 'Would fill' : 'Filled') . ' api_ecarts rows: ' . $rowsCount);
+        $this->line('Cities table: unchanged');
+        $this->line('Sales table: unchanged');
 
         return 0;
     }
@@ -150,13 +76,13 @@ class SyncOzoneCities extends Command
      *
      * @param array $apiCities
      * @param bool $dryRun
-     * @return void
+     * @return int
      */
     protected function syncApiEcarts(array $apiCities, $dryRun)
     {
         if (!Schema::hasTable('api_ecarts')) {
             $this->warn('Table api_ecarts is missing. Run migrations to enable diff export.');
-            return;
+            return 0;
         }
 
         $apiByName = [];
@@ -220,7 +146,6 @@ class SyncOzoneCities extends Command
                 DB::table('api_ecarts')->insert($rows);
             }
         }
-
-        $this->line(($dryRun ? 'Would fill' : 'Filled') . ' api_ecarts rows: ' . count($rows));
+        return count($rows);
     }
 }
