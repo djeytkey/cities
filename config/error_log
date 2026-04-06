@@ -1,0 +1,240 @@
+[06-Aug-2025 01:45:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[06-Aug-2025 01:45:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php on line 18
+[06-Aug-2025 01:45:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php on line 19
+[08-Aug-2025 00:34:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php on line 18
+[08-Aug-2025 00:48:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[08-Aug-2025 01:16:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[08-Aug-2025 01:16:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[08-Aug-2025 10:58:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php on line 18
+[08-Aug-2025 10:58:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 02:24:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 02:24:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php on line 19
+[11-Aug-2025 02:24:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php on line 18
+[11-Aug-2025 02:35:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 02:35:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php on line 18
+[11-Aug-2025 02:35:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php on line 19
+[11-Aug-2025 02:37:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 02:37:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php on line 18
+[11-Aug-2025 02:37:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php on line 19
+[11-Aug-2025 02:41:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 02:41:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php on line 18
+[11-Aug-2025 02:41:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php on line 19
+[11-Aug-2025 02:50:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 03:02:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 03:02:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 03:02:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 03:02:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 03:02:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 03:02:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 03:02:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 03:02:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 03:02:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 03:09:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 03:09:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php on line 18
+[11-Aug-2025 03:09:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 03:09:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php on line 18
+[11-Aug-2025 03:09:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php on line 18
+[11-Aug-2025 03:09:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 03:09:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php on line 18
+[11-Aug-2025 03:09:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 03:09:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php on line 18
+[11-Aug-2025 03:09:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 03:09:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php on line 19
+[11-Aug-2025 03:09:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php on line 19
+[11-Aug-2025 03:09:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php on line 19
+[11-Aug-2025 03:09:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php on line 19
+[11-Aug-2025 03:09:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php on line 19
+[11-Aug-2025 03:24:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 03:24:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 03:24:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 03:24:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 03:24:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[11-Aug-2025 03:24:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php on line 18
+[11-Aug-2025 03:24:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php on line 18
+[11-Aug-2025 03:24:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php on line 18
+[11-Aug-2025 03:24:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php on line 18
+[11-Aug-2025 03:24:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php on line 18
+[11-Aug-2025 03:28:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[01-Dec-2025 02:04:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/database.php on line 18
+[01-Dec-2025 02:04:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/app.php on line 16
+[01-Dec-2025 02:04:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home2/vidu3124/magasin.nourehijab-affiliate.com/config/mail.php on line 19
